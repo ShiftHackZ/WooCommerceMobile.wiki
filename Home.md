@@ -3,7 +3,7 @@
 ## Product plans
 
 ### Plans for first stable release
-- [ ] Redesign product review card
+- [X] Redesign product review card
 - [ ] Implement order detail screen
 - [ ] Review the help section
 
