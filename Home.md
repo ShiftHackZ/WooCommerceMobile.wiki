@@ -6,6 +6,7 @@
 - [X] Redesign product review card
 - [ ] Implement order detail screen
 - [ ] Review the help section
+- [ ] Splash Screen / App Icon / Branding
 
 ### Future features
 - [ ] Implement shop on map feature (maybe migrate to openstreetmap)
