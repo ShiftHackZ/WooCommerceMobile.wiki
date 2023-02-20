@@ -5,7 +5,7 @@
 ### Plans for first stable release
 - [X] Redesign product review card
 - [ ] Implement order detail screen
-- [ ] Review the help section
+- [X] Review the help section
 - [ ] Splash Screen / App Icon / Branding
 
 ### Future features
